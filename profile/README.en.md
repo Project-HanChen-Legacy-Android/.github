@@ -3,7 +3,7 @@
 
 # HanChen’s legacy Android projects
 
-[HanChen (ZZDDDD_HanChen)](https://github.com/ZZDDDDHanChen) started and manages these projects for older Android devices. Each project is independent. Test results apply only to the listed hardware revision.
+This is an index of old Android device development projects initiated and managed by [正在打電動的寒辰 (ZZDDDD_HanChen)](https://github.com/ZZDDDDHanChen). Each project is independent. Test results apply only to the listed hardware revision.
 
 | Device and project | System | Test results and risks |
 |---|---|---|
