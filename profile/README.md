@@ -3,7 +3,7 @@
 
 # 寒辰旧安项目
 
-[寒辰（ZZDDDD_HanChen）](https://github.com/ZZDDDDHanChen)发起并管理的旧 Android 设备项目索引。各设备独立开发，测试结果仅适用于标明的硬件版本。
+这是由[正在打電動的寒辰（ZZDDDD_HanChen）](https://github.com/ZZDDDDHanChen)发起并管理的旧 Android 设备开发项目索引。各设备独立开发，测试结果仅适用于标明的硬件版本。
 
 | 设备与项目 | 系统 | 实测与风险 |
 |---|---|---|
